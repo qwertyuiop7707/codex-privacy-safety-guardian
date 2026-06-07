@@ -1,0 +1,7 @@
+interface:
+  display_name: "Privacy Safety Guardian"
+  short_description: "Guard privacy, installs, logs, and risky commands."
+  default_prompt: "Use $codex-privacy-safety-guardian to review this task for project-local installation, privacy, skill-installation, retention, output, external-sharing, reuse, and dangerous-command risks before proceeding."
+
+policy:
+  allow_implicit_invocation: true
